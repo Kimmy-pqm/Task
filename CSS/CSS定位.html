@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>定位</title>
+    <style>
+        .box1{
+            height: 350px;
+            background-color: aqua;
+        }
+        .box-normal1{
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+        }
+        .box-normal2{
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+        }
+        .box-relative{
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+            position: relative;
+            left: 50px;
+            right: 50px;
+            top: 50px;
+            bottom: 50px;
+        }
+        .box2{
+            height: 350px;
+            background-color: aquamarine;
+            margin-bottom: 300px;
+        }
+        .box-absolute{
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+            position: absolute;
+            left: 50px;
+        }
+        .box-fixed{
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            position: fixed;
+            top: 300px;
+            right: 0;
+        }
+    </style>
+</head>
+<body>
+   <h1>相对定位</h1> 
+   <div class="box1">
+    <div class="box-normal1"></div>
+     <div class="box-relative"></div>
+      <div class="box-normal2"></div>
+   </div>
+
+   <h1>绝对定位</h1>
+   <div class="box2">
+    <div class="box-normal1"></div>
+     <div class="box-absolute"></div>
+      <div class="box-normal2"></div>
+   </div>
+<h1>固定定位</h1>
+   <div class="box-fixed"></div>
+</body>
+</html>
