@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1.变量的声明
+        var a = 10;
+        // variable 变量 具有函数作用域 尽量不用
+        let b = 20;
+        // let 变量 具有块级作用域 更安全更灵活
+        const c = 30;
+        // 常量
+        //?变量提升是指在代码执行前，变量的声明会被提升到当前作用域的最前面，但不会提升赋值操作。使用var声明的变量会被提升，而使用let和const声明的变量不会被提升。
+        //?作用域是指变量的可访问范围。var声明的变量具有函数作用域，而let和const声明的变量具有块级作用域。
+        console.log(a,b,c); // 10 20 30
+        let text = "帅炸天";
+        console.log(text); // 帅炸天
+        let empty_value = null;
+        console.log(empty_value); // null
+        
+        let age=0;
+
+        if(age>18){
+            console.log("你已经成年了");
+        }else{
+            console.log("你还未成年");
+        }
+
+        // let time=23;
+        // if(time<12){
+        //     alert("上午好");
+        // }else if(time<18){
+        //     alert("下午好");
+        // }else{
+        //     alert("晚上好");
+        // }
+
+        for(let i=1; i<11; i++){
+// i++的意思是i=i+1
+        console.log(i)
+        }
+
+        let count =1;
+
+        while(count<=10){
+            console.log(count);
+            count++;
+        }
+
+        
+        for(var i=0; i<8; i++){
+            if(i==2){
+                continue;
+            }
+            if(i==4){
+                break;
+            }
+            console.log(i);
+        }
+
+        // // 2.数据类型
+        // // number string boolean null undefined object
+        // let num = 100; // number
+        // let str = "hello"; // string
+        // let bool = true; // boolean
+        // let n = null; // null
+        // let u; // undefined
+        // let obj = {name: "张三", age: 18}; // object
+
+        // console.log(typeof num); // number
+        // console.log(typeof str); // string
+        // console.log(typeof bool); // boolean
+        // console.log(typeof n); // object
+        // console.log(typeof u); // undefined
+        // console.log(typeof obj); // object
+        </script>
+</body>
+</html>
