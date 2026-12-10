@@ -1,8 +1,8 @@
 # Task
 ## 阶段一
-[阶段一](https://github.com/Kimmy-pqm/Task/stage1)
+[阶段一](https://github.com/Kimmy-pqm/Task/tree/main/stage1))
 ## 阶段二
-[阶段二](https://github.com/Kimmy-pqm/Task/stage2)
+[阶段二](https://github.com/Kimmy-pqm/Task/tree/main/stage2)
 ## 阶段三
 [CSS](https://github.com/Kimmy-pqm/Task/CSS)
 [JS](https://github.com/Kimmy-pqm/Task/JS)
